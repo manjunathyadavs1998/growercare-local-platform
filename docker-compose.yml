@@ -149,7 +149,7 @@ services:
   # debezium/register.sh; the CDC password comes from the environment (config provider "env").
   # Profile "events": the heaviest container, only needed to see outbox events reach Kafka (COMPOSE_PROFILES).
   connect:
-    image: quay.io/debezium/connect:3.7.0.Final
+    image: quay.io/debezium/connect:3.8.0.Final
     container_name: gc-connect
     profiles: ["events"]
     environment:
