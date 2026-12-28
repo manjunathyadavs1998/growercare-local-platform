@@ -118,7 +118,7 @@ services:
   # Single-node Kafka in KRaft mode (no ZooKeeper), the same product as MSK. Containers use kafka:9092, the host
   # (services, smoke test) uses localhost:9094. Data is ephemeral: Debezium resumes from its replication slot.
   kafka:
-    image: apache/kafka:4.3.1
+    image: apache/kafka:4.4.0
     container_name: gc-kafka
     environment:
       KAFKA_NODE_ID: 1
